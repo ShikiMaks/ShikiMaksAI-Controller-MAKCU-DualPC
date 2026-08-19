@@ -24,4 +24,4 @@ You may add your own custom models if you wish! Currently, only .onnx formats ar
 💬 Community & Support
 Want to connect with Shiki, leave feedback, report bugs, or ask questions about the AI?
 Join our official Discord community here:
-👉 Join the ShikiMaks Discord Server
+👉 Join the ShikiMaks Discord Server https://discord.gg/ptm5BKd4gr
