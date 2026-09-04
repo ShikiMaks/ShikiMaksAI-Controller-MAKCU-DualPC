@@ -2,6 +2,7 @@ ShikiMaks AI - Console/DualPC MAKCU AI Project
 Welcome to the official release of ShikiMaks AI, an advanced, highly optimized computer vision tracking and aim-assist project designed specifically for Console and Dual-PC setups.
 ⚠️ HARDWARE REQUIREMENT ⚠️
 A MAKCU device is strictly required to use this software. This project relies on the MAKCU hardware to translate calculated AI movements into undetectable, hardware-level inputs. The software will not function without it.
+screen capture of some sort (whether its a game capture, or you stream via gamepass, psnow , chia, or any other way) this is an opencv project. 
 🔧 Supported Firmwares & Credits
 To ensure full compatibility, your MAKCU device must be running the supported custom firmware.
 Download Firmware: GitHub Releases (v0.5.0)
